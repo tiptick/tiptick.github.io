@@ -1,0 +1,27 @@
+ort=STATION
+titel.de=Sonderzug
+titel.en=Special Train
+titel.es=Tren especial
+titel.fr=Train spécial
+titel.pt=Trem especial
+...ZG. NB.ZN.|1|03 11 14
+.NSSSG NK.... .SH...|1|11 21 22
+..B.NG NNH...|1|02 11 12
+.....G NK...K TBBTNK|1|20 22 25
+....NG NB.SK.|1|04 11 14
+.NTB.F NTK..F NHNF.K ...K.G|2|01 05 21 22
+WGBW.. ...K.. NNTK..|2|00 02 13 22
+.NK... NKA..H .B.NNK ...GNW|1|01 02 15 21
+KW.SG. NK.H.. .B.K..|1|01 03 11 21
+..NF.. .NKK.. .KBFA. NK.G..|3|12 23 24 31
+ZTTG.. .FTZB. NSK...|2|01 02 13 14 22
+NKB.F. .KK... .NKNF. ..NHG.|0|02 12 21 23 32
+.ZWZKG .K..TH NH....|2|01 02 14 15 21
+.B.SF. NKGNW. .F.F.. .NNK..|1|01 14 21 23 31
+...F.. NFTK.. .SKNG.|1|03 11 13 22 23
+.NNNF. NKNW.. .NK... ..B.NG|1|01 11 12 13 32 34
+...NNG .NSKN. NK..H. .B.NH.|2|03 13 14 21 31 33
+....B. NF..H. .B.NK. .GNNTN|1|14 23 24 33 34 35
+KTF... HKNNNG NK.F.. .NTK..|2|01 02 12 13 14 33
+ZFK..G NZKNSK ..NK.K ...B.K|1|00 01 12 13 23 35
+ende

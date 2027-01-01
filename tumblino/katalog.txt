@@ -1,0 +1,6 @@
+# Tumblino
+# Nummer Fassung Format Erscheinungstag
+1 1 1 2027-01-01
+2 1 1 2027-01-01
+3 1 1 2027-02-01
+4 1 1 2027-03-01

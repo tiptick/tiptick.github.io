@@ -1,0 +1,27 @@
+ort=TOWER
+titel.de=Nachtschicht
+titel.en=Night Shift
+titel.es=Turno de noche
+titel.fr=Équipe de nuit
+titel.pt=Turno da noite
+NNZF.. .Z.B.G|0|03 11 13
+.ZTA.. NZF.G. ..B.H.|1|02 11 24
+NTZK.. NKZBGW|1|02 11 13
+.ZTNG. NF.... .NB.ZB|1|01 03 25
+NZF... ..NGZF|0|02 12 14
+TZH... HTNSG. NK.... .K..ZN|2|00 02 10 34
+....NG NZNTK. ....AZ|1|04 11 14 25
+.HZNT. NNNNH. ..GNN. ....HZ|1|04 11 14 35
+BZTF.. NSHSG. Z.....|1|00 01 03 20
+.S.... .HZTNT NNTH.. .GNNNZ|2|11 12 14 33
+...GTT ....TH NBNTH.|2|04 14 15 21 23
+..NF.. .NHF.Z NK.G.. NTZ...|2|11 12 15 21 31
+NZN... .ZNK.G ...NNH|0|02 11 12 13 24
+F...G. HWZNH. NKW... .ZK...|2|10 11 12 13 14
+.GBBTF NZHA.. ZB.H..|1|02 04 11 12 21
+...ZFH ..GSTH .NF... NHSZSF|3|03 04 15 31 32 34
+NNNF.F ...FZH ...NH. .ZNG..|0|02 03 05 15 23 32
+NNTF.. ...FGZ NZFTNT .HN...|0|01 15 20 22 24 31
+...ZH. ..NF.. NTHF.. .GSTZ.|2|03 04 12 22 23 33
+NNKZK. ..NKKZ ...KTG ...B.F|0|03 04 15 23 33 35
+ende
